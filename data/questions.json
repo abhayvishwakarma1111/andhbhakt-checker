@@ -1,0 +1,1172 @@
+[
+  {
+    "id": "q1",
+    "q": "The road in front of your house is full of potholes. Why?",
+    "options": [
+      { "id": "a1", "text": "Corrupt contractors and bad drainage" },
+      { "id": "b2", "text": "It keeps drivers awake and prevents over-speeding" },
+      { "id": "c3", "text": "Space tech applied to road design so potholes can harvest rainwater" }
+    ]
+  },
+  {
+    "id": "q2",
+    "q": "Petrol prices jump by ₹10 overnight. What is the real reason?",
+    "options": [
+      { "id": "a1", "text": "High government taxes and global crude rates" },
+      { "id": "b2", "text": "A masterstroke to promote morning walks and good cardio" },
+      { "id": "c3", "text": "Foreign oil cartels testing our mental endurance" }
+    ]
+  },
+  {
+    "id": "q3",
+    "q": "WhatsApp forward says NASA recorded 'Om' sound from the sun. What do you do?",
+    "options": [
+      { "id": "a1", "text": "Ignore it as fake news" },
+      { "id": "b2", "text": "Forward it with 10 folded-hand emojis immediately" },
+      { "id": "c3", "text": "Comment 'NASA finally catching up to ancient wisdom!'" }
+    ]
+  },
+  {
+    "id": "q4",
+    "q": "Tomato and onion prices reach ₹120/kg. Your reaction?",
+    "options": [
+      { "id": "a1", "text": "Terrible supply-chain management and inflation" },
+      { "id": "b2", "text": "Great initiative to encourage intermittent fasting" },
+      { "id": "c3", "text": "Middlemen conspiracy to stop common people from eating salads" }
+    ]
+  },
+  {
+    "id": "q5",
+    "q": "Air quality index (AQI) crosses 450 and the city looks smoky. What is it?",
+    "options": [
+      { "id": "a1", "text": "Dangerous toxic pollution from smoke and vehicles" },
+      { "id": "b2", "text": "Romantic winter fog full of natural minerals" },
+      { "id": "c3", "text": "Western sensor mafia trying to ruin our festival mood" }
+    ]
+  },
+  {
+    "id": "q6",
+    "q": "A TV news anchor is screaming at the screen with sirens blaring. Why?",
+    "options": [
+      { "id": "a1", "text": "Cheap drama for TRP and ad revenue" },
+      { "id": "b2", "text": "Fearless journalism shaking the foundation of enemies" },
+      { "id": "c3", "text": "Higher volume guarantees 100% pure truth" }
+    ]
+  },
+  {
+    "id": "q7",
+    "q": "Power goes out for 4 hours in the middle of summer. What happened?",
+    "options": [
+      { "id": "a1", "text": "Overloaded local transformer and bad maintenance" },
+      { "id": "b2", "text": "Digital detox drive so families can sit together in the heat" },
+      { "id": "c3", "text": "Secret grid testing for future supersonic power supply" }
+    ]
+  },
+  {
+    "id": "q8",
+    "q": "A newly built bridge shows cracks within a month. Your verdict?",
+    "options": [
+      { "id": "a1", "text": "Substandard cement and corrupt engineers" },
+      { "id": "b2", "text": "The bridge is just stretching to settle into the soil" },
+      { "id": "c3", "text": "Enemy laser technology weakening our concrete from orbit" }
+    ]
+  },
+  {
+    "id": "q9",
+    "q": "A foreign celebrity posts a single neutral tweet about local news. What to do?",
+    "options": [
+      { "id": "a1", "text": "Ignore it, it's just someone's opinion" },
+      { "id": "b2", "text": "Demand a police case for international conspiracy" },
+      { "id": "c3", "text": "Spam their Instagram comments with 500 recipe copies" }
+    ]
+  },
+  {
+    "id": "q10",
+    "q": "Unemployment report shows youth looking for jobs. The explanation?",
+    "options": [
+      { "id": "a1", "text": "Lack of new industrial jobs and poor hiring market" },
+      { "id": "b2", "text": "Youth are too relaxed and prefer chilling on reels" },
+      { "id": "c3", "text": "Selling tea and snacks is a multi-million-dollar startup industry" }
+    ]
+  },
+  {
+    "id": "q11",
+    "q": "Global hunger index gives your country a low rank. What is the truth?",
+    "options": [
+      { "id": "a1", "text": "We need better nutrition programs for rural areas" },
+      { "id": "b2", "text": "The surveyors surveyed 4 hungry people outside a gym" },
+      { "id": "c3", "text": "International conspiracy jealous of our heavy street food" }
+    ]
+  },
+  {
+    "id": "q12",
+    "q": "A friend shows you a government official audit that disproves a viral meme. You:",
+    "options": [
+      { "id": "a1", "text": "Read the audit and accept the facts" },
+      { "id": "b2", "text": "Ask who paid him to talk against the narrative" },
+      { "id": "c3", "text": "Reply with an emotional reel video with aggressive background music" }
+    ]
+  },
+  {
+    "id": "q13",
+    "q": "Train gets delayed by 8 hours. Why?",
+    "options": [
+      { "id": "a1", "text": "Signal faults and poor track management" },
+      { "id": "b2", "text": "Giving passengers time to enjoy the scenic platform beauty" },
+      { "id": "c3", "text": "The train stopped to let birds pass across the tracks safely" }
+    ]
+  },
+  {
+    "id": "q14",
+    "q": "Rupee value falls down against the US dollar. How do you explain it?",
+    "options": [
+      { "id": "a1", "text": "Trade deficit and global financial conditions" },
+      { "id": "b2", "text": "Dollar is actually falling by becoming too heavy to hold" },
+      { "id": "c3", "text": "Deliberate tactic so foreigners spend more money when they visit" }
+    ]
+  },
+  {
+    "id": "q15",
+    "q": "A local hospital has no beds available. What is the root cause?",
+    "options": [
+      { "id": "a1", "text": "Underfunded health budget and lack of doctors" },
+      { "id": "b2", "text": "People are losing natural immunity by not drinking turmeric milk" },
+      { "id": "c3", "text": "Doctors hiding beds to create artificial drama for TV" }
+    ]
+  },
+  {
+    "id": "q16",
+    "q": "Government spends ₹500 Crores on billboard ads instead of schools. Your view?",
+    "options": [
+      { "id": "a1", "text": "Wastage of taxpayer money on self-promotion" },
+      { "id": "b2", "text": "Necessary to spread happiness and positive vibes on roads" },
+      { "id": "c3", "text": "Billboards protect buildings from direct sun heat" }
+    ]
+  },
+  {
+    "id": "q17",
+    "q": "A newly installed government website crashes on launch day. Why?",
+    "options": [
+      { "id": "a1", "text": "Cheap servers and zero load-testing" },
+      { "id": "b2", "text": "Too much love and patriotism crashed the server" },
+      { "id": "c3", "text": "Foreign hackers jealous of our digital progress" }
+    ]
+  },
+  {
+    "id": "q18",
+    "q": "Plastic ban is announced, but massive chemical factories dump waste in the river. You think:",
+    "options": [
+      { "id": "a1", "text": "Hypocritical rule that punishes small vendors while ignoring big polluters" },
+      { "id": "b2", "text": "Drinking coconut water without a straw builds character" },
+      { "id": "c3", "text": "5D chess plan: once straws are gone, rivers will clean themselves automatically" }
+    ]
+  },
+  {
+    "id": "q19",
+    "q": "A guru claims clapping your hands for 5 minutes kills all stomach bacteria. Your action?",
+    "options": [
+      { "id": "a1", "text": "Tell people to consult an actual doctor" },
+      { "id": "b2", "text": "Clap vigorously before every meal" },
+      { "id": "c3", "text": "Share in 10 groups saying 'Medical science is speechless!'" }
+    ]
+  },
+  {
+    "id": "q20",
+    "q": "A 10-lane expressway gets flooded like a river after 15 minutes of rain. What happened?",
+    "options": [
+      { "id": "a1", "text": "Zero drainage planning and corrupt civil works" },
+      { "id": "b2", "text": "Multi-purpose project: road for cars, canal for boats" },
+      { "id": "c3", "text": "Clouds targeted that exact road under foreign orders" }
+    ]
+  },
+  {
+    "id": "q21",
+    "q": "You see a blurry photo of a leader with a fake quote on Facebook. What do you do?",
+    "options": [
+      { "id": "a1", "text": "Fact-check and report it as fake" },
+      { "id": "b2", "text": "Like and share because 'the emotion behind it is real'" },
+      { "id": "c3", "text": "Save it as wallpaper for daily motivation" }
+    ]
+  },
+  {
+    "id": "q22",
+    "q": "University question papers leak online before the exam. How did it happen?",
+    "options": [
+      { "id": "a1", "text": "Corrupt exam mafia and weak security" },
+      { "id": "b2", "text": "A friendly test to see how fast students can download files" },
+      { "id": "c3", "text": "Anti-national students deliberately leaking papers to ruin exam mood" }
+    ]
+  },
+  {
+    "id": "q23",
+    "q": "Your flight gets delayed by 6 hours without any explanation. Your thought?",
+    "options": [
+      { "id": "a1", "text": "Airline mismanagement and terrible customer care" },
+      { "id": "b2", "text": "Opportunity to practice deep meditation at the airport gate" },
+      { "id": "c3", "text": "Pilot took time to calculate the most patriotic flight path" }
+    ]
+  },
+  {
+    "id": "q24",
+    "q": "A sports stadium is named after a living political leader instead of a sportsman. What is your take?",
+    "options": [
+      { "id": "a1", "text": "Ego-driven vanity project" },
+      { "id": "b2", "text": "Great motivation for players to run under such a mighty name" },
+      { "id": "c3", "text": "Sports players haven't contributed as much to nation building anyway" }
+    ]
+  },
+  {
+    "id": "q25",
+    "q": "Tap water in your city is coming out yellow and smelling weird. Why?",
+    "options": [
+      { "id": "a1", "text": "Broken sewage pipes mixing with drinking water" },
+      { "id": "b2", "text": "Natural mineral water packed with organic herbal goodness" },
+      { "id": "c3", "text": "Unpatriotic citizens complaining about free flavored hydration" }
+    ]
+  },
+  {
+    "id": "q26",
+    "q": "A video clip on YouTube has 'WATCH BEFORE IT GETS DELETED!'. How authentic is it?",
+    "options": [
+      { "id": "a1", "text": "100% clickbait for views" },
+      { "id": "b2", "text": "Hidden truth that top authorities are trying to hide" },
+      { "id": "c3", "text": "Secret raw intelligence file leaked for common citizens" }
+    ]
+  },
+  {
+    "id": "q27",
+    "q": "A leader gives a 2-hour speech with lots of poetry but zero data on economy. Your reaction?",
+    "options": [
+      { "id": "a1", "text": "No real substance or policy solutions" },
+      { "id": "b2", "text": "Tears in eyes because the voice was so powerful" },
+      { "id": "c3", "text": "Data is for accountants; true leaders rule hearts with vibes" }
+    ]
+  },
+  {
+    "id": "q28",
+    "q": "The local municipality digs up a newly tarred road just 3 days after making it. Why?",
+    "options": [
+      { "id": "a1", "text": "Zero communication between road and pipeline departments" },
+      { "id": "b2", "text": "Double employment scheme for construction workers" },
+      { "id": "c3", "text": "Testing the asphalt's internal flexibility" }
+    ]
+  },
+  {
+    "id": "q29",
+    "q": "A WhatsApp audio claims drinking boiling water with ginger prevents every disease. You:",
+    "options": [
+      { "id": "a1", "text": "Warn the family not to skip real medicines" },
+      { "id": "b2", "text": "Drink 5 litres of boiling ginger water immediately" },
+      { "id": "c3", "text": "Share to 20 contacts with 'Ancient secret doctor lobby doesn't want you to know'" }
+    ]
+  },
+  {
+    "id": "q30",
+    "q": "You score 'Moderate Bias' on this quiz. What is your final takeaway?",
+    "options": [
+      { "id": "a1", "text": "I should read more diverse news sources" },
+      { "id": "b2", "text": "The quiz creator is an anti-national funded by foreign NGOs" },
+      { "id": "c3", "text": "The algorithm was clearly hacked to defame my pure intentions" }
+    ]
+  },
+  {
+    "id": "q31",
+    "q": "A historic library is torn down to build a 24/7 selfie-point park. Your view?",
+    "options": [
+      { "id": "a1", "text": "Destruction of education and heritage for cheap PR" },
+      { "id": "b2", "text": "Books give headaches anyway; filters give confidence" },
+      { "id": "c3", "text": "A tactical upgrade to boost the local Instagram creator economy" }
+    ]
+  },
+  {
+    "id": "q32",
+    "q": "The local train is so crowded you are hanging halfway outside the door. Why?",
+    "options": [
+      { "id": "a1", "text": "Terrible frequency and lack of public transport investment" },
+      { "id": "b2", "text": "Free full-body natural breeze workout on the move" },
+      { "id": "c3", "text": "Dynamic acrobatic training to keep citizens agile and ready" }
+    ]
+  },
+  {
+    "id": "q33",
+    "q": "A municipal worker is seen spray-painting dead grass green with paint. What is this?",
+    "options": [
+      { "id": "a1", "text": "Shameless cosmetic scam to hide dried-up lawns" },
+      { "id": "b2", "text": "Advanced instant chlorophyll booster technology" },
+      { "id": "c3", "text": "Aesthetic mental therapy to keep drivers in high spirits" }
+    ]
+  },
+  {
+    "id": "q34",
+    "q": "Your phone's mobile network drops during an important call. The reason?",
+    "options": [
+      { "id": "a1", "text": "Poor tower infrastructure and spectrum congestion" },
+      { "id": "b2", "text": "Telecom company ensuring you do not waste too much time gossiping" },
+      { "id": "c3", "text": "Secret jamming signals from foreign satellites targeting your phone" }
+    ]
+  },
+  {
+    "id": "q35",
+    "q": "A brand new smart express train gets pelted with stones on day one. Your conclusion?",
+    "options": [
+      { "id": "a1", "text": "Lack of civic sense and weak law enforcement" },
+      { "id": "b2", "text": "Passionate citizens testing the glass durability in real-time" },
+      { "id": "c3", "text": "Slow-train lobby desperately trying to sabotage futuristic speed" }
+    ]
+  },
+  {
+    "id": "q36",
+    "q": "Food inspectors find chalk powder mixed in grocery store milk. What happened?",
+    "options": [
+      { "id": "a1", "text": "Illegal food adulteration and greedy sellers" },
+      { "id": "b2", "text": "Free calcium supplementation for strong bones" },
+      { "id": "c3", "text": "A conspiracy by foreign oats-milk companies to defame pure dairy" }
+    ]
+  },
+  {
+    "id": "q37",
+    "q": "Cooking gas cylinder price goes up by ₹150 this month. What is the explanation?",
+    "options": [
+      { "id": "a1", "text": "Subsidy cuts and international LPG pricing" },
+      { "id": "b2", "text": "A push to make families eat raw salads and get shredded" },
+      { "id": "c3", "text": "Global energy cartels trying to break our culinary spirit" }
+    ]
+  },
+  {
+    "id": "q38",
+    "q": "A politician with 15 serious criminal cases is welcomed with floral garlands. Why?",
+    "options": [
+      { "id": "a1", "text": "Criminalization of politics and blind party loyalty" },
+      { "id": "b2", "text": "He is just misunderstood and has a pure golden heart" },
+      { "id": "c3", "text": "Court cases are simply a badge of honor for fearless ground leaders" }
+    ]
+  },
+  {
+    "id": "q39",
+    "q": "Garbage piles up on the street corner for 10 straight days. The reason?",
+    "options": [
+      { "id": "a1", "text": "Failed municipal waste collection and budget leakage" },
+      { "id": "b2", "text": "Natural open-air composting demonstration for locals" },
+      { "id": "c3", "text": "Stray animals testing the nutritional diversity of modern packaging" }
+    ]
+  },
+  {
+    "id": "q40",
+    "q": "A viral forwarded graphic claims a popular cold drink dissolves gold coins. You:",
+    "options": [
+      { "id": "a1", "text": "Call out basic chemistry nonsense and scroll past" },
+      { "id": "b2", "text": "Stop drinking all liquids except boiled rain water" },
+      { "id": "c3", "text": "Forward to family chat: 'Look what foreign brands are feeding our kids!'" }
+    ]
+  },
+  {
+    "id": "q41",
+    "q": "A public school has 1 teacher for 150 students across five grades. What is this?",
+    "options": [
+      { "id": "a1", "text": "Disastrous underfunding of basic public education" },
+      { "id": "b2", "text": "Ancient gurukul system where students master self-learning" },
+      { "id": "c3", "text": "Building multitasking superpowers in one legendary educator" }
+    ]
+  },
+  {
+    "id": "q42",
+    "q": "A local authority bans couples from sitting in public parks. The rationale?",
+    "options": [
+      { "id": "a1", "text": "Moral policing and unnecessary authoritarian control" },
+      { "id": "b2", "text": "Saving green grass from excessive emotional weight" },
+      { "id": "c3", "text": "Preventing youth from getting distracted from 24/7 nation-building" }
+    ]
+  },
+  {
+    "id": "q43",
+    "q": "A billionaire's multi-million-dollar loan is quietly written off by public banks. Your view?",
+    "options": [
+      { "id": "a1", "text": "Corporate cronyism draining public taxpayer deposits" },
+      { "id": "b2", "text": "Giving visionary captains of industry financial breathing room" },
+      { "id": "c3", "text": "Money was just numbers anyway; wealth creation is purely spiritual" }
+    ]
+  },
+  {
+    "id": "q44",
+    "q": "A famous celebrity claims chanting a specific phrase stopped an earthquake. You think:",
+    "options": [
+      { "id": "a1", "text": "Anti-scientific superstition misleading gullible fans" },
+      { "id": "b2", "text": "Tectonic plates definitely respond to acoustic decibel frequency" },
+      { "id": "c3", "text": "Geology textbooks are outdated and need an immediate rewrite" }
+    ]
+  },
+  {
+    "id": "q45",
+    "q": "A new flyover has a sharp 90-degree blind turn that causes weekly accidents. Why?",
+    "options": [
+      { "id": "a1", "text": "Incompetent blueprint design and corrupt safety clearance" },
+      { "id": "b2", "text": "Engineered to test braking reflexes of modern drivers" },
+      { "id": "c3", "text": "Futuristic drift-racing design gifted to daily commuters" }
+    ]
+  },
+  {
+    "id": "q46",
+    "q": "A private hospital bills ₹50,000 for 2 band-aids and a cotton swab. Your assessment?",
+    "options": [
+      { "id": "a1", "text": "Rampant private healthcare gouging and lack of price caps" },
+      { "id": "b2", "text": "Premium cotton enriched with high-class healing vibrations" },
+      { "id": "c3", "text": "Paying high bills builds gratitude for being alive" }
+    ]
+  },
+  {
+    "id": "q47",
+    "q": "City drains overflow into houses during a mild 20-minute drizzle. What happened?",
+    "options": [
+      { "id": "a1", "text": "Pre-monsoon drain desilting funds were pocketed without work" },
+      { "id": "b2", "text": "Indoor water feature delivered straight to your living room" },
+      { "id": "c3", "text": "Foreign storm clouds dumped illegal high-density water droplets" }
+    ]
+  },
+  {
+    "id": "q48",
+    "q": "A TV channel runs a 3-hour debate titled 'Is coffee an anti-national drink?'. Your take?",
+    "options": [
+      { "id": "a1", "text": "Peak intellectual brain-rot for sensational ratings" },
+      { "id": "b2", "text": "Crucial patriotic analysis protecting our traditional hot water habits" },
+      { "id": "c3", "text": "Coffee beans are secretly funded by Western cafe lobbies" }
+    ]
+  },
+  {
+    "id": "q49",
+    "q": "A government office requires 14 paper photocopies with blue ink signatures to issue a digital ID. Why?",
+    "options": [
+      { "id": "a1", "text": "Archaic red tape and fake digitalization" },
+      { "id": "b2", "text": "Supporting the struggling local photocopy shop economy" },
+      { "id": "c3", "text": "Physical paper preserves your soul better than digital chips" }
+    ]
+  },
+  {
+    "id": "q50",
+    "q": "The local river turns pitch black with factory chemicals and dead fish surface. The diagnosis?",
+    "options": [
+      { "id": "a1", "text": "Criminal industrial pollution and zero environmental enforcement" },
+      { "id": "b2", "text": "River detoxing naturally through dramatic color therapy" },
+      { "id": "c3", "text": "Fish voluntarily sacrificing themselves to protest dirty thoughts" }
+    ]
+  },
+  {
+    "id": "q51",
+    "q": "A newly installed public statue starts peeling its bronze paint within 10 days. Why?",
+    "options": [
+      { "id": "a1", "text": "Cheap tin metal coated with low-grade golden spray" },
+      { "id": "b2", "text": "The statue is shedding its outer layer for vintage aesthetic vibes" },
+      { "id": "c3", "text": "Pigeons specifically trained by opposition groups to scratch the surface" }
+    ]
+  },
+  {
+    "id": "q52",
+    "q": "Your internet is shut down for 3 days because 10 people protested 40 km away. You feel:",
+    "options": [
+      { "id": "a1", "text": "Gross overreach of administrative power disrupting daily life" },
+      { "id": "b2", "text": "Grateful for mandatory digital detox and peaceful quiet time" },
+      { "id": "c3", "text": "Internet is a foreign invention anyway; pigeons are more reliable" }
+    ]
+  },
+  {
+    "id": "q53",
+    "q": "A self-proclaimed health guru sells ordinary mud in a box for ₹1,200 as 'Earth Energy'. You:",
+    "options": [
+      { "id": "a1", "text": "Report the fraud scheme to consumer protection cell" },
+      { "id": "b2", "text": "Apply it all over your face to absorb cosmic balance" },
+      { "id": "c3", "text": "Buy a carton to gift all relatives for positive health karma" }
+    ]
+  },
+  {
+    "id": "q54",
+    "q": "The national highway toll tax is doubled while the road has 40 diversions. The explanation?",
+    "options": [
+      { "id": "a1", "text": "Highway toll mafia overcharging drivers for broken roads" },
+      { "id": "b2", "text": "Diversions are scenic detours designed to explore rural beauty" },
+      { "id": "c3", "text": "Paying high toll charges builds emotional connection with the asphalt" }
+    ]
+  },
+  {
+    "id": "q55",
+    "q": "A political leader claims ancient ancestors flew solar-powered jets to Mars. Your thought?",
+    "options": [
+      { "id": "a1", "text": "Wild fairy tales without archaeological or scientific proof" },
+      { "id": "b2", "text": "Modern science is just slowly copying blueprints left by our sages" },
+      { "id": "c3", "text": "NASA is keeping the original solar engine parts locked in Area 51" }
+    ]
+  },
+  {
+    "id": "q56",
+    "q": "Government census is delayed for 6 years straight. What is the real logic?",
+    "options": [
+      { "id": "a1", "text": "Avoiding real statistical data on poverty and unemployment" },
+      { "id": "b2", "text": "Counting people too often makes them feel self-conscious" },
+      { "id": "c3", "text": "True population growth is felt by the heart, not by counting heads" }
+    ]
+  },
+  {
+    "id": "q57",
+    "q": "A fire station truck reaches a burning building 2 hours late because it was stuck in a VIP convoy. Your take?",
+    "options": [
+      { "id": "a1", "text": "Senseless VIP culture putting human lives at extreme risk" },
+      { "id": "b2", "text": "VIP aura naturally weakens flames from a distance" },
+      { "id": "c3", "text": "Fire had plenty of time to rethink its destructive behavior" }
+    ]
+  },
+  {
+    "id": "q58",
+    "q": "A meme says eating 3 raw garlic pods while facing North attracts wealth. You do what?",
+    "options": [
+      { "id": "a1", "text": "Laugh at the absurdity and close the app" },
+      { "id": "b2", "text": "Eat 6 garlic pods just to double the incoming money" },
+      { "id": "c3", "text": "Forward with text: 'Try it tonight, results guaranteed by midnight!'" }
+    ]
+  },
+  {
+    "id": "q59",
+    "q": "A major municipal hospital has dogs sleeping on patient beds. What is the reason?",
+    "options": [
+      { "id": "a1", "text": "Shocking failure of hospital sanitation and security" },
+      { "id": "b2", "text": "Free natural pet therapy provided by the government" },
+      { "id": "c3", "text": "Dogs are acting as honorary junior doctors during night shifts" }
+    ]
+  },
+  {
+    "id": "q60",
+    "q": "A new policy ruins small retail businesses while giant malls thrive. How do you justify it?",
+    "options": [
+      { "id": "a1", "text": "Policy favoring corporate giants at the cost of local vendors" },
+      { "id": "b2", "text": "Small vendors need to learn to build multi-billion dollar apps" },
+      { "id": "c3", "text": "Pain today will magically turn every corner shop into an empire tomorrow" }
+    ]
+  },
+  {
+    "id": "q61",
+    "q": "The city air purifier tower worth ₹20 Crores hasn't worked for a single day. Why?",
+    "options": [
+      { "id": "a1", "text": "Wasteful gimmick project to siphon off public funds" },
+      { "id": "b2", "text": "It purifies the atmosphere quietly using invisible magnetic vibes" },
+      { "id": "c3", "text": "The tower is resting so its filters don't get tired too soon" }
+    ]
+  },
+  {
+    "id": "q62",
+    "q": "A famous social media influencer promotes a fake betting app to teenagers. Your reaction?",
+    "options": [
+      { "id": "a1", "text": "Predatory scamming that requires strict criminal investigation" },
+      { "id": "b2", "text": "Youth are learning dynamic high-frequency digital finance" },
+      { "id": "c3", "text": "Anyone losing money just lacked a winning winner-mindset" }
+    ]
+  },
+  {
+    "id": "q63",
+    "q": "A local railway platform gets renamed 3 times in 2 years while toilets remain broken. Your take?",
+    "options": [
+      { "id": "a1", "text": "Superficial name-changing politics ignoring real passenger problems" },
+      { "id": "b2", "text": "Historic cultural correction that instantly improves train speed" },
+      { "id": "c3", "text": "Reading the new name board purifies passengers before boarding" }
+    ]
+  },
+  {
+    "id": "q64",
+    "q": "A state exam is cancelled 10 minutes before starting due to question paper leak. The students should:",
+    "options": [
+      { "id": "a1", "text": "Protest against administrative corruption and demand accountability" },
+      { "id": "b2", "text": "Treat it as an extra 6-month revision holiday gifted by authorities" },
+      { "id": "c3", "text": "Realize that true knowledge cannot be tested by mere question papers" }
+    ]
+  },
+  {
+    "id": "q65",
+    "q": "The price of medicine for diabetes doubles in one week. The reason?",
+    "options": [
+      { "id": "a1", "text": "Pharma price deregulation and lack of generic price monitoring" },
+      { "id": "b2", "text": "Encouraging patients to cut sugar using pure mental willpower" },
+      { "id": "c3", "text": "Foreign insulin lobby terrified of our herbal kitchen remedies" }
+    ]
+  },
+  {
+    "id": "q66",
+    "q": "A city park is paved completely with concrete, leaving zero soil. Why?",
+    "options": [
+      { "id": "a1", "text": "Ecological illiteracy and greedy civil tiling tenders" },
+      { "id": "b2", "text": "Soil gets muddy during rain; concrete provides sleek modern footing" },
+      { "id": "c3", "text": "Concrete reflects positive sunlight straight into the city chakra" }
+    ]
+  },
+  {
+    "id": "q67",
+    "q": "A TV debate panel consists of 8 people screaming over each other simultaneously. What do you see?",
+    "options": [
+      { "id": "a1", "text": "Unwatchable circus replacing real news journalism" },
+      { "id": "b2", "text": "Democracy operating at maximum acoustic decibel frequency" },
+      { "id": "c3", "text": "The anchor's vocal cords are fighting the nation's spiritual enemies" }
+    ]
+  },
+  {
+    "id": "q68",
+    "q": "Your municipal corporation increases property tax by 40% with zero new services. Your reaction?",
+    "options": [
+      { "id": "a1", "text": "Unjustified extortion of law-abiding homeowners" },
+      { "id": "b2", "text": "Proud to contribute extra funds for future dream projects" },
+      { "id": "c3", "text": "Paying higher tax makes the bricks of your house spiritually stronger" }
+    ]
+  },
+  {
+    "id": "q69",
+    "q": "A WhatsApp video shows an egg bouncing like a ball and claims all market eggs are plastic. You:",
+    "options": [
+      { "id": "a1", "text": "Know it's a frozen boiled egg debunked 10 years ago" },
+      { "id": "b2", "text": "Stop eating eggs and switch to chewing raw neem leaves" },
+      { "id": "c3", "text": "Forward with caption: 'Beware! Chemical mafia targets breakfast!'" }
+    ]
+  },
+  {
+    "id": "q70",
+    "q": "A newly inaugurated airport terminal has water leaking through its roof during first rain. Why?",
+    "options": [
+      { "id": "a1", "text": "Rushed shoddy construction and corrupt inspection sign-offs" },
+      { "id": "b2", "text": "Indoor water cascade designed to give tropical rainforest vibes" },
+      { "id": "c3", "text": "Rain clouds were too excited to check out the new duty-free shops" }
+    ]
+  },
+  {
+    "id": "q71",
+    "q": "A public sector bank deducts ₹250 from your account for 'SMS Alert Charges'. What is this?",
+    "options": [
+      { "id": "a1", "text": "Hidden junk fees to milk small depositors" },
+      { "id": "b2", "text": "A tiny premium for the emotional peace of receiving a text" },
+      { "id": "c3", "text": "Direct digital donation towards national telecommunication dominance" }
+    ]
+  },
+  {
+    "id": "q72",
+    "q": "A prominent speaker says watching foreign animated cartoons destroys our ancient DNA. You think:",
+    "options": [
+      { "id": "a1", "text": "Stupid fear-mongering targeting harmless children's entertainment" },
+      { "id": "b2", "text": "Children should only watch 10-hour documentaries on ancient weapons" },
+      { "id": "c3", "text": "Anime pixels contain hypnotic signals designed to soften bone density" }
+    ]
+  },
+  {
+    "id": "q73",
+    "q": "The city cuts down 5,000 mature trees overnight for an empty ceremonial corridor. Your take?",
+    "options": [
+      { "id": "a1", "text": "Ecological disaster that will spike local summer temperatures" },
+      { "id": "b2", "text": "Trees were blocking the grand panoramic vision of modern cement" },
+      { "id": "c3", "text": "Oxygen can easily be imported in compressed steel cans later" }
+    ]
+  },
+  {
+    "id": "q74",
+    "q": "A popular soda brand reduces its bottle size by 20% while keeping the price same. What is this?",
+    "options": [
+      { "id": "a1", "text": "Classic sneaky shrinkflation hurting consumers" },
+      { "id": "b2", "text": "A caring corporate initiative to help consumers reduce sugar intake" },
+      { "id": "c3", "text": "Smaller bottles are lighter to carry, promoting ergonomic wrist health" }
+    ]
+  },
+  {
+    "id": "q75",
+    "q": "A leader claims their opponent uses dark black magic to influence stock markets. Your reaction?",
+    "options": [
+      { "id": "a1", "text": "Absurd superstition used to cover up weak economic governance" },
+      { "id": "b2", "text": "Occult stock trading is a known secret among global hedge funds" },
+      { "id": "c3", "text": "Bulls and bears on the market floor are definitely spiritual entities" }
+    ]
+  },
+  {
+    "id": "q76",
+    "q": "A public library gets completely closed down to create extra parking for municipal officers. Why?",
+    "options": [
+      { "id": "a1", "text": "Gross anti-intellectual prioritization of official luxury over public education" },
+      { "id": "b2", "text": "Bureaucratic SUVs require peace and spacious shade to function" },
+      { "id": "c3", "text": "Digital PDFs made physical books an unnecessary waste of oxygen" }
+    ]
+  },
+  {
+    "id": "q77",
+    "q": "A famous TV anchor calls anyone who asks for better hospital facilities a 'negative complainer'. You feel:",
+    "options": [
+      { "id": "a1", "text": "Shameless propaganda attacking ordinary citizens' basic rights" },
+      { "id": "b2", "text": "True patriots focus on glorious monuments, not temporary bandages" },
+      { "id": "c3", "text": "Asking for medicine shows a lack of spiritual self-healing willpower" }
+    ]
+  },
+  {
+    "id": "q78",
+    "q": "An official government data report on child poverty suddenly goes missing from the website. What happened?",
+    "options": [
+      { "id": "a1", "text": "Deliberate data suppression to avoid bad publicity" },
+      { "id": "b2", "text": "The data was so positive that the server blushed and hid it" },
+      { "id": "c3", "text": "Western cyber forces deleted the file out of sheer jealousy" }
+    ]
+  },
+  {
+    "id": "q79",
+    "q": "A street food vendor is fined ₹10,000 for using a paper bag while mega-factories pour poison in the lake. Your thought?",
+    "options": [
+      { "id": "a1", "text": "Bullying the poor while shielding giant industrial polluters" },
+      { "id": "b2", "text": "Law and order must always start with the weakest person first" },
+      { "id": "c3", "text": "Paper bags carry unpatriotic fibers that disrupt civic harmony" }
+    ]
+  },
+  {
+    "id": "q80",
+    "q": "A meme claims drinking lukewarm saltwater through your left nostril unlocks 100% brain capacity. You:",
+    "options": [
+      { "id": "a1", "text": "Warn people against dangerous quack practices" },
+      { "id": "b2", "text": "Try it immediately while watching morning motivational reels" },
+      { "id": "c3", "text": "Share to 5 groups: 'Modern doctors will never teach you this secret!'" }
+    ]
+  },
+  {
+    "id": "q81",
+    "q": "The city zoo runs out of food for animals, but opens a ₹5 Crore VIP gate. Your assessment?",
+    "options": [
+      { "id": "a1", "text": "Shocking administrative corruption and animal cruelty" },
+      { "id": "b2", "text": "Animals are practicing voluntary intermittent fasting for longevity" },
+      { "id": "c3", "text": "The VIP gate radiates positive energy that satisfies animal hunger" }
+    ]
+  },
+  {
+    "id": "q82",
+    "q": "A newly bought government hospital MRI machine stays in a wooden crate for 4 years. Why?",
+    "options": [
+      { "id": "a1", "text": "Zero planning for technicians, space, and electricity supply" },
+      { "id": "b2", "text": "The machine is aging gracefully like vintage wine to improve scan accuracy" },
+      { "id": "c3", "text": "Opening the box too early might expose the magnetic coils to evil eye" }
+    ]
+  },
+  {
+    "id": "q83",
+    "q": "Your state electricity board increases power tariff by 35% during peak heatwaves. The reason?",
+    "options": [
+      { "id": "a1", "text": "Covering up massive transmission losses and distribution debt" },
+      { "id": "b2", "text": "Motivating citizens to sit under shady trees like ancient philosophers" },
+      { "id": "c3", "text": "High electricity bills generate patriotic heat that boosts the economy" }
+    ]
+  },
+  {
+    "id": "q84",
+    "q": "A bridge over a dry riverbed takes 12 years to build, but has no approach road. What is this?",
+    "options": [
+      { "id": "a1", "text": "Monumental contractor fraud and zero administrative coordination" },
+      { "id": "b2", "text": "An artistic monument celebrating the pure concept of elevation" },
+      { "id": "c3", "text": "Built ahead of its time for futuristic flying vehicles" }
+    ]
+  },
+  {
+    "id": "q85",
+    "q": "A viral post says placing a cut onion in the corner of a room absorbs 5G radiation. You:",
+    "options": [
+      { "id": "a1", "text": "Laugh at the absurdity and ignore it" },
+      { "id": "b2", "text": "Put an onion next to your laptop and mobile charger" },
+      { "id": "c3", "text": "Forward to 10 family groups: 'NASA secret leaked by organic scientists!'" }
+    ]
+  },
+  {
+    "id": "q86",
+    "q": "A public school roof leaks so badly that students hold umbrellas inside the classroom. Your view?",
+    "options": [
+      { "id": "a1", "text": "Disgraceful neglect of basic school infrastructure" },
+      { "id": "b2", "text": "Experiential monsoon learning combined with umbrella-balancing skills" },
+      { "id": "c3", "text": "Raindrops inside the room stimulate alpha brainwaves for exam toppers" }
+    ]
+  },
+  {
+    "id": "q87",
+    "q": "A municipal corporation spends ₹10 Crores on musical fountains while sewage flows on main roads. Why?",
+    "options": [
+      { "id": "a1", "text": "Wasting taxpayer funds on flashy PR while basic hygiene collapses" },
+      { "id": "b2", "text": "Classical tunes from the fountain harmonize the city's collective aura" },
+      { "id": "c3", "text": "Fountain water mist neutralizes sewage smell through spiritual resonance" }
+    ]
+  },
+  {
+    "id": "q88",
+    "q": "A famous guru claims sleeping facing South-East causes instant bankruptcy. What do you do?",
+    "options": [
+      { "id": "a1", "text": "Ignore unscientific myths and sleep comfortably" },
+      { "id": "b2", "text": "Rearrange all bedroom furniture using a magnetic compass" },
+      { "id": "c3", "text": "Accuse your landlord of building an anti-prosperity bedroom layout" }
+    ]
+  },
+  {
+    "id": "q89",
+    "q": "A public bus catches fire because it was driven for 15 years past its scrap date. The explanation?",
+    "options": [
+      { "id": "a1", "text": "Criminal negligence by the state transport department" },
+      { "id": "b2", "text": "The bus retired heroically with a dramatic ceremonial finale" },
+      { "id": "c3", "text": "Spontaneous thermal energy generated by excessive passenger patriotism" }
+    ]
+  },
+  {
+    "id": "q90",
+    "q": "A food delivery app introduces a 'Rain Platform Processing Environmental Fee'. What is this?",
+    "options": [
+      { "id": "a1", "text": "Greedy corporate price-gouging hidden under fancy jargon" },
+      { "id": "b2", "text": "A tiny premium to support the digital cloud ecosystem" },
+      { "id": "c3", "text": "A divine contribution to appease rain clouds for smoother delivery" }
+    ]
+  },
+  {
+    "id": "q91",
+    "q": "A city’s smart-bike rental scheme has zero bikes left after 2 weeks because all were stolen. Why?",
+    "options": [
+      { "id": "a1", "text": "Poor tracking tech, zero security, and total administrative failure" },
+      { "id": "b2", "text": "Public enthusiasm was so intense that bikes integrated directly into homes" },
+      { "id": "c3", "text": "Anti-cycling lobby sent undercover agents to dismantle green progress" }
+    ]
+  },
+  {
+    "id": "q92",
+    "q": "A regional airline leaves 40 passengers' luggage behind to save fuel. How is it justified?",
+    "options": [
+      { "id": "a1", "text": "Terrible airline operational management and passenger harassment" },
+      { "id": "b2", "text": "Teaching travelers the noble art of minimalist detachment from luggage" },
+      { "id": "c3", "text": "Lighter airplanes fly closer to heaven with zero baggage karma" }
+    ]
+  },
+  {
+    "id": "q93",
+    "q": "A TV channel reports on an alien spaceship landing in a local village with dramatic sound effects. Your reaction?",
+    "options": [
+      { "id": "a1", "text": "Peak sensationalist clown journalism" },
+      { "id": "b2", "text": "Aliens finally recognizing our nation as the true center of the universe" },
+      { "id": "c3", "text": "Foreign space agencies trying to hide interplanetary diplomacy" }
+    ]
+  },
+  {
+    "id": "q94",
+    "q": "The municipality removes all trash cans from streets to 'keep roads clean'. Your verdict?",
+    "options": [
+      { "id": "a1", "text": "Brainless administrative decision causing instant street littering" },
+      { "id": "b2", "text": "No dustbins means no visual reminder of waste; pure aesthetic genius" },
+      { "id": "c3", "text": "Citizens should carry garbage in their pockets to build moral discipline" }
+    ]
+  },
+  {
+    "id": "q95",
+    "q": "A public water pipeline bursts and floods 3 residential sectors for 48 hours. What happened?",
+    "options": [
+      { "id": "a1", "text": "Corroded pipes, lack of maintenance, and zero pressure monitoring" },
+      { "id": "b2", "text": "A surprise community pool experience gifted by local authorities" },
+      { "id": "c3", "text": "High-pressure patriotic water breaking free from underground oppression" }
+    ]
+  },
+  {
+    "id": "q96",
+    "q": "A meme claims chanting numbers in reverse unlocks hidden bank balances. You do what?",
+    "options": [
+      { "id": "a1", "text": "Report the post for promoting gullible superstition" },
+      { "id": "b2", "text": "Chant '99-98-97' while checking your ATM balance" },
+      { "id": "c3", "text": "Forward to your friends: 'Try before the central bank patches this glitch!'" }
+    ]
+  },
+  {
+    "id": "q97",
+    "q": "A public university builds a ₹2 Crore ornamental gold-plated gate while science labs have no beakers. Why?",
+    "options": [
+      { "id": "a1", "text": "Superficial vanity expenditure ignoring basic academic needs" },
+      { "id": "b2", "text": "Entering through a golden gate instantly elevates student IQ by 20 points" },
+      { "id": "c3", "text": "Chemical beakers break easily; golden gates represent eternal knowledge" }
+    ]
+  },
+  {
+    "id": "q98",
+    "q": "The city bus service replaces conductors with a broken QR machine that never scans. Your take?",
+    "options": [
+      { "id": "a1", "text": "Half-baked digital rollout causing mass transit chaos" },
+      { "id": "b2", "text": "Commuters getting free biometric wrist-stretching exercise daily" },
+      { "id": "c3", "text": "QR codes test the emotional patience required for digital nirvana" }
+    ]
+  },
+  {
+    "id": "q99",
+    "q": "A politician promises that potholes will disappear within 24 hours of winning. What is your thought?",
+    "options": [
+      { "id": "a1", "text": "Classic unrealistic election-season gimmick" },
+      { "id": "b2", "text": "Visionary leadership capable of bending civil engineering physics" },
+      { "id": "c3", "text": "Potholes will self-heal out of respect once the victory is announced" }
+    ]
+  },
+  {
+    "id": "q100",
+    "q": "A major government portal requires an OTP, but sends it 45 minutes after the session expires. Why?",
+    "options": [
+      { "id": "a1", "text": "Incompetent telecom gateway integration and horrible UX" },
+      { "id": "b2", "text": "A tactical security layer to ensure only the most patient citizens log in" },
+      { "id": "c3", "text": "The OTP travels through deep space relays to prevent foreign interception" }
+    ]
+  },
+  {
+    "id": "q101",
+    "q": "A newly tarred road gets washed away in the very first 10-minute shower. Your explanation?",
+    "options": [
+      { "id": "a1", "text": "Contractor used cheap bitumen and skipped base compaction" },
+      { "id": "b2", "text": "Eco-friendly temporary road designed to dissolve and return to mother earth" },
+      { "id": "c3", "text": "Rain droplets fell with unpatriotic anti-infrastructure velocity" }
+    ]
+  },
+  {
+    "id": "q102",
+    "q": "A hospital replaces qualified ICU nurses with uncertified volunteers with badges. What is this?",
+    "options": [
+      { "id": "a1", "text": "Dangerous cost-cutting that threatens patient lives" },
+      { "id": "b2", "text": "Empowering enthusiastic youth with hands-on medical adventure" },
+      { "id": "c3", "text": "Badges carry positive magnetic vibrations that cure diseases faster" }
+    ]
+  },
+  {
+    "id": "q103",
+    "q": "A famous social media influencer claims drinking raw neem oil at 4 AM cures bad luck. You:",
+    "options": [
+      { "id": "a1", "text": "Call out the nonsensical medical misinformation" },
+      { "id": "b2", "text": "Gulp down 2 tablespoons tomorrow at dawn just to be safe" },
+      { "id": "c3", "text": "Post a selfie with the neem bottle with the caption '#DetoxDestiny'" }
+    ]
+  },
+  {
+    "id": "q104",
+    "q": "A local authority paints street trees in alternate white and red stripes. Why?",
+    "options": [
+      { "id": "a1", "text": "Pointless cosmetic spending to show fake departmental activity" },
+      { "id": "b2", "text": "Helps trees stand at attention in patriotic uniform" },
+      { "id": "c3", "text": "Red and white stripes confuse termites through psychological warfare" }
+    ]
+  },
+  {
+    "id": "q105",
+    "q": "A private airline charges an extra ₹500 for 'Middle Seat Window View'. What is this?",
+    "options": [
+      { "id": "a1", "text": "Ridiculous predatory fees targeting helpless passengers" },
+      { "id": "b2", "text": "Fair price for the privilege of looking past another passenger's shoulder" },
+      { "id": "c3", "text": "A nominal investment in spatial visual geometry" }
+    ]
+  },
+  {
+    "id": "q106",
+    "q": "A public library replaces all books with giant LED screens playing promotional reels. Your view?",
+    "options": [
+      { "id": "a1", "text": "Total destruction of quiet reading culture and intellectual spaces" },
+      { "id": "b2", "text": "Upgrading slow readers to high-speed visual stimulation" },
+      { "id": "c3", "text": "Paper causes eye strain; 4K neon displays purify mental vision" }
+    ]
+  },
+  {
+    "id": "q107",
+    "q": "A leader claims an upcoming celestial alignment will automatically solve rural unemployment. You think:",
+    "options": [
+      { "id": "a1", "text": "Unscientific distraction to escape economic responsibility" },
+      { "id": "b2", "text": "Planetary gravity definitely creates dynamic corporate job openings" },
+      { "id": "c3", "text": "Orthodox economists cannot grasp cosmic macro-finance" }
+    ]
+  },
+  {
+    "id": "q108",
+    "q": "A city’s smart-traffic lights stay red for 8 minutes and green for 5 seconds. The rationale?",
+    "options": [
+      { "id": "a1", "text": "Broken timing algorithms and incompetent traffic police software" },
+      { "id": "b2", "text": "Gives drivers ample time to practice breathing exercises inside cars" },
+      { "id": "c3", "text": "8-minute red lights build supreme civic patience for nation-building" }
+    ]
+  },
+  {
+    "id": "q109",
+    "q": "A public water tank has pigeon nests inside and delivers muddy water. The official response?",
+    "options": [
+      { "id": "a1", "text": "Criminal municipal neglect and water contamination" },
+      { "id": "b2", "text": "Organic bird-fortified herbal tea delivered straight to home taps" },
+      { "id": "c3", "text": "Citizens should celebrate harmony between urban plumbing and wildlife" }
+    ]
+  },
+  {
+    "id": "q110",
+    "q": "A debate anchor claims questioning any government policy is a sign of personal negativity. You feel:",
+    "options": [
+      { "id": "a1", "text": "Authoritarian conditioning aimed at killing democratic accountability" },
+      { "id": "b2", "text": "Complaining spreads bad vibes; constant applause brings positive aura" },
+      { "id": "c3", "text": "True patriots smile at potholes and celebrate rising prices" }
+    ]
+  },
+  {
+    "id": "q111",
+    "q": "A municipal corporation installs gold-painted flowerpots on highway dividers that get stolen in 2 days. Why?",
+    "options": [
+      { "id": "a1", "text": "Wasteful beautification without basic security or common sense" },
+      { "id": "b2", "text": "Pots were distributed organically to elevate domestic home gardens" },
+      { "id": "c3", "text": "Gold paint radiated too much prosperity for the highway to handle" }
+    ]
+  },
+  {
+    "id": "q112",
+    "q": "A major express train is flagged off 3 times in 3 different cities for photo-ops. Your assessment?",
+    "options": [
+      { "id": "a1", "text": "Cheap political theater wasting public time and resources" },
+      { "id": "b2", "text": "Every city deserves the spiritual thrill of waving green flags" },
+      { "id": "c3", "text": "Triple inauguration charges the locomotive engine with triple positive aura" }
+    ]
+  },
+  {
+    "id": "q113",
+    "q": "A WhatsApp voice note claims rubbing crushed chalk on mobile screens stops tracking. You:",
+    "options": [
+      { "id": "a1", "text": "Explain basic touchscreen tech and delete the message" },
+      { "id": "b2", "text": "Smear blackboard chalk over your smartphone screen immediately" },
+      { "id": "c3", "text": "Forward to family: 'Simple home trick big tech doesn't want you to know!'" }
+    ]
+  },
+  {
+    "id": "q114",
+    "q": "A town’s garbage dump catches fire every summer, choking the city for 2 weeks. The explanation?",
+    "options": [
+      { "id": "a1", "text": "Failed biomining, methane mismanagement, and criminal landfill neglect" },
+      { "id": "b2", "text": "Natural thermal self-cleaning process of urban solid waste" },
+      { "id": "c3", "text": "Smoke particles form an invisible shield protecting the city from satellites" }
+    ]
+  },
+  {
+    "id": "q115",
+    "q": "A public school board replaces computer labs with traditional counting beads. The rationale?",
+    "options": [
+      { "id": "a1", "text": "Regressive anti-tech policies crippling students' career readiness" },
+      { "id": "b2", "text": "Wooden beads protect children from the dangerous evil of silicon chips" },
+      { "id": "c3", "text": "Bead-based counting connects brainwaves directly to ancient numerical energy" }
+    ]
+  },
+  {
+    "id": "q116",
+    "q": "A leader claims an economic recession is an optical illusion created by people looking at numbers. You think:",
+    "options": [
+      { "id": "a1", "text": "Pathetic denial of real inflation, job losses, and economic pain" },
+      { "id": "b2", "text": "If you don't look at prices, things are technically not expensive" },
+      { "id": "c3", "text": "Numbers are abstract Western tools designed to confuse happy minds" }
+    ]
+  },
+  {
+    "id": "q117",
+    "q": "A hospital’s emergency ramp is so steep that stretchers roll backwards. What happened?",
+    "options": [
+      { "id": "a1", "text": "Flawed civil engineering and zero safety inspection" },
+      { "id": "b2", "text": "A dynamic fitness ramp designed to test the arm strength of ward boys" },
+      { "id": "c3", "text": "Steep angles help patients slide down faster during quick discharges" }
+    ]
+  },
+  {
+    "id": "q118",
+    "q": "A telecom company hikes monthly recharge rates by 25% while decreasing daily data limits. Your take?",
+    "options": [
+      { "id": "a1", "text": "Unchecked telecom oligopoly exploiting consumer dependence" },
+      { "id": "b2", "text": "A thoughtful initiative to curb late-night doom-scrolling habits" },
+      { "id": "c3", "text": "Paying more for less data strengthens your spiritual focus on reality" }
+    ]
+  },
+  {
+    "id": "q119",
+    "q": "A civic authority installs plastic grass carpets over dirt patches in public parks. Why?",
+    "options": [
+      { "id": "a1", "text": "Cosmetic corruption that destroys soil biodiversity" },
+      { "id": "b2", "text": "Plastic grass never dries, never needs water, and is forever green" },
+      { "id": "c3", "text": "Synthetic carpets prevent earthworms from disturbing citizen picnics" }
+    ]
+  },
+  {
+    "id": "q120",
+    "q": "A popular news channel debates a cartoon character's political loyalty for 2 hours. Your impression?",
+    "options": [
+      { "id": "a1", "text": "Desperate sensationalist circus masking real national emergencies" },
+      { "id": "b2", "text": "Essential ideological scrutiny of fictional animated influences on children" },
+      { "id": "c3", "text": "Cartoons have secret psychological frequencies that shape foreign policy" }
+    ]
+  },
+  {
+    "id": "q121",
+    "q": "A government department spends 90% of its annual budget in the last 48 hours of March. Why?",
+    "options": [
+      { "id": "a1", "text": "Panic budget-burning to prevent fund lapses without real utility" },
+      { "id": "b2", "text": "A dynamic high-speed economic stimulus executed with surgical timing" },
+      { "id": "c3", "text": "March financial air carries magical multiplier effects for state tenders" }
+    ]
+  },
+  {
+    "id": "q122",
+    "q": "A newly installed pedestrian footbridge has stairs that lead straight into a solid concrete pillar. What is this?",
+    "options": [
+      { "id": "a1", "text": "Gross engineering incompetence and zero site inspection" },
+      { "id": "b2", "text": "A philosophical dead-end meant to make pedestrians ponder life choices" },
+      { "id": "c3", "text": "Pillars are engineered to test the quantum tunneling ability of citizens" }
+    ]
+  },
+  {
+    "id": "q123",
+    "q": "A viral claim states that drinking rainwater collected on a Tuesday cures chronic back pain. You do what?",
+    "options": [
+      { "id": "a1", "text": "Advise against drinking unboiled, unfiltered rainwater" },
+      { "id": "b2", "text": "Keep 4 buckets outside next Tuesday just in case" },
+      { "id": "c3", "text": "Forward to family chat: 'Tuesday rain carries special planetary ions!'" }
+    ]
+  },
+  {
+    "id": "q124",
+    "q": "A state exam board issues admit cards featuring photos of cartoon dogs instead of students. What happened?",
+    "options": [
+      { "id": "a1", "text": "Horrendous database mismanagement and zero quality verification" },
+      { "id": "b2", "text": "A friendly psychological initiative to reduce pre-exam tension" },
+      { "id": "c3", "text": "Dog photos protect student identities from evil orbital scanning" }
+    ]
+  },
+  {
+    "id": "q125",
+    "q": "A municipality builds a grand fountain in a locality where residents get tap water once a week. Your assessment?",
+    "options": [
+      { "id": "a1", "text": "Insulting municipal vanity mocking citizens' basic water deprivation" },
+      { "id": "b2", "text": "Residents can enjoy visual hydration even if their buckets are dry" },
+      { "id": "c3", "text": "Watching water dance builds mental abundance that replaces physical thirst" }
+    ]
+  },
+  {
+    "id": "q126",
+    "q": "A leading politician claims that high youth unemployment is just a rumor spread by lazy job seekers. You think:",
+    "options": [
+      { "id": "a1", "text": "Arrogant dismissal of harsh socio-economic ground realities" },
+      { "id": "b2", "text": "Jobs exist everywhere; people just lack the courage to start a tea stall" },
+      { "id": "c3", "text": "Unemployment is an abstract mental concept created by foreign theorists" }
+    ]
+  },
+  {
+    "id": "q127",
+    "q": "A public hospital turns off its main power generators during a blackout to save diesel. What is the take?",
+    "options": [
+      { "id": "a1", "text": "Criminal hospital mismanagement risking critical patients' lives" },
+      { "id": "b2", "text": "Promoting sustainable green energy and dark therapy in the ICU" },
+      { "id": "c3", "text": "Doctors perform better surgery under the natural romantic glow of candles" }
+    ]
+  },
+  {
+    "id": "q128",
+    "q": "A wellness influencer claims looking at the midday sun without blinking cures myopia. Your reaction?",
+    "options": [
+      { "id": "a1", "text": "Warn that direct sun-gazing causes permanent retinal burn and blindness" },
+      { "id": "b2", "text": "Stare at the sun for 20 seconds to see if your vision sharpens" },
+      { "id": "c3", "text": "Share with caption: 'Optometrists hate this free natural eye hack!'" }
+    ]
+  },
+  {
+    "id": "q129",
+    "q": "A municipal corporation spends ₹1 Crore on a welcome gate, but the connecting road is broken dirt. Why?",
+    "options": [
+      { "id": "a1", "text": "Senseless priority on cosmetic optics over functional infrastructure" },
+      { "id": "b2", "text": "First impressions matter most; the gate uplifts driver spirits immediately" },
+      { "id": "c3", "text": "The gate acts as an energetic portal that makes dirt roads feel like silk" }
+    ]
+  },
+  {
+    "id": "q130",
+    "q": "You complete this expanded 130-question diagnostic test. What is your final conclusion?",
+    "options": [
+      { "id": "a1", "text": "Satire is a great mirror to question our cognitive blind spots and biases" },
+      { "id": "b2", "text": "The entire questionnaire was designed by an international conspiracy group" },
+      { "id": "c3", "text": "I will share this quiz with an aggressive caption to test everyone's true loyalty" }
+    ]
+  }
+]

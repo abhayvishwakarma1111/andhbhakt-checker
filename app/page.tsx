@@ -1,69 +1,295 @@
-import Image from "next/image";
+import { ArrowRight } from "lucide-react";
+import Image from 'next/image';
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
+    <main className="min-h-screen bg-[#121212] text-[#f4f4f5]">
+
+      {/* ================= NAVBAR ================= */}
+      <nav className="w-full border-b border-white/[0.08] bg-[#121212]/95 backdrop-blur-md">
+        <div className="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+
+          {/* Logo */}
           <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="/"
+            className="flex items-center gap-2.5 group"
           >
             <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
+                    src="/AClogo.png" // Place your file inside the /public folder
+                    alt="User profile picture"
+                    width={800} 
+                      height={500}
+                      // 3. Use Tailwind to set your desired display height; auto-width preserves proportions
+                      className="h-15 md:h-25 w-auto object-contain" 
+                      priority // Tells Next.js to load the logo immediately without lazy-loading
+                  />
+
+            <span className="font-bold text-xl tracking-tight">
+              Andhbhakt{" "}
+              <span className="text-[#10b981]">Checker</span>
+            </span>
           </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+
+          {/* Navigation */}
+          <div className="hidden sm:flex items-center gap-7 text-sm text-zinc-400">
+
+            <a
+              href="/"
+              className="text-[#f4f4f5] hover:text-[#2dd4bf] transition-colors"
+            >
+              Home
+            </a>
+
+            <a
+              href="/how-it-works"
+              className="hover:text-[#2dd4bf] transition-colors"
+            >
+              How It Works
+            </a>
+
+            <a
+              href="/andhbhakt-symptoms"
+              className="hover:text-[#2dd4bf] transition-colors"
+            >
+              Andhbhakt Symptoms
+            </a>
+
+          </div>
+
+          {/* Mobile */}
+          <div className="sm:hidden text-xs text-zinc-500">
+            Satire™
+          </div>
+
         </div>
-      </main>
-    </div>
+      </nav>
+
+
+      {/* ================= HERO ================= */}
+      <section className="relative overflow-hidden">
+
+        {/* Emerald background glow */}
+        <div className="absolute top-[-180px] left-1/2 -translate-x-1/2 w-[520px] h-[520px] bg-[#10b981]/10 blur-[130px] rounded-full pointer-events-none" />
+
+        <div className="relative max-w-4xl mx-auto px-5 sm:px-8 pt-20 sm:pt-28 pb-16 text-center">
+
+          {/* Badge */}
+          <div className="inline-flex items-center gap-2 mb-7 px-3.5 py-1.5 rounded-full border border-white/[0.08] bg-[#18181b] text-xs sm:text-sm text-zinc-400">
+
+            <span className="w-1.5 h-1.5 rounded-full bg-[#10b981] shadow-[0_0_8px_rgba(16,185,129,0.7)]" />
+
+            Scientifically questionable. Emotionally accurate.
+
+          </div>
+
+
+          {/* Main Heading */}
+          <h1 className="text-5xl sm:text-6xl md:text-7xl font-black tracking-tight leading-[0.95]">
+
+            Are You{" "}
+
+            <span className="text-[#10b981]">
+              Andhbhakt?
+            </span>
+
+          </h1>
+
+
+          <h2 className="mt-5 text-2xl sm:text-3xl font-bold text-zinc-300">
+            There is only one way to find out.
+          </h2>
+
+
+          {/* Description */}
+          <p className="max-w-2xl mx-auto mt-6 text-base sm:text-lg text-zinc-400 leading-relaxed">
+            Answer 8 completely unbiased questions and discover your
+            scientifically questionable level of political devotion.
+          </p>
+
+
+          {/* CTA */}
+          <div className="mt-9">
+
+            <a
+              href="/quiz"
+              className="inline-flex items-center justify-center gap-2 bg-[#10b981] hover:bg-[#2dd4bf] text-[#121212] px-7 py-3.5 rounded-xl font-bold text-base sm:text-lg transition-all duration-200 hover:scale-[1.03] shadow-lg shadow-[#10b981]/10"
+            >
+              Start the Test
+              <ArrowRight size={19} />
+            </a>
+
+          </div>
+
+
+          <p className="mt-4 text-xs text-zinc-600">
+            Takes approximately 3 minutes. Emotional damage may vary.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      {/* ================= FAKE CREDENTIALS ================= */}
+      <section className="max-w-2xl mx-auto px-5 sm:px-8 pb-14">
+
+        <div className="relative rounded-2xl border border-white/[0.08] bg-[#18181b] overflow-hidden">
+
+          {/* Accent line */}
+          <div className="h-1 bg-gradient-to-r from-[#10b981] to-[#2dd4bf]" />
+
+          <div className="p-6 sm:p-7">
+
+            <div className="flex items-center justify-between mb-5">
+
+              <div>
+
+                <p className="text-xs uppercase tracking-[0.18em] text-[#10b981] font-bold">
+                  Laboratory Findings
+                </p>
+
+                <h3 className="mt-1 text-lg font-bold">
+                  Completely Legit Research™
+                </h3>
+
+              </div>
+
+              <div className="text-2xl">
+                🧪
+              </div>
+
+            </div>
+
+
+            {/* Stats */}
+            <div className="grid sm:grid-cols-3 gap-3">
+
+              <div className="rounded-xl border border-white/[0.08] bg-[#121212] p-4">
+
+                <div className="text-[#10b981] font-bold mb-1">
+                  10,000+
+                </div>
+
+                <p className="text-xs text-zinc-500 leading-relaxed">
+                  Forwarded messages analysed
+                </p>
+
+              </div>
+
+
+              <div className="rounded-xl border border-white/[0.08] bg-[#121212] p-4">
+
+                <div className="text-[#2dd4bf] font-bold mb-1">
+                  4D
+                </div>
+
+                <p className="text-xs text-zinc-500 leading-relaxed">
+                  Political analysis technology
+                </p>
+
+              </div>
+
+
+              <div className="rounded-xl border border-white/[0.08] bg-[#121212] p-4">
+
+                <div className="text-zinc-200 font-bold mb-1">
+                  100%
+                </div>
+
+                <p className="text-xs text-zinc-500 leading-relaxed">
+                  Absolutely no scientific basis
+                </p>
+
+              </div>
+
+            </div>
+
+
+            <p className="mt-5 text-center text-xs text-zinc-600 italic">
+              *The methodology is classified because we made it up.
+            </p>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      {/* ================= DISCLAIMER ================= */}
+      <section className="max-w-3xl mx-auto px-5 sm:px-8 pb-16 text-center">
+
+        <div className="border-l-2 border-[#10b981] pl-5 text-left max-w-xl mx-auto">
+
+          <p className="text-sm text-zinc-400 leading-relaxed">
+            Your answers are confidential, your result is questionable.
+          </p>
+
+          <p className="mt-2 text-xs text-zinc-600">
+            This is satire. Please don't call your uncle about it.
+          </p>
+
+        </div>
+
+      </section>
+
+
+      {/* ================= SOCIALS ================= */}
+      <section className="border-t border-white/[0.08]">
+
+        <div className="max-w-4xl mx-auto px-5 sm:px-8 py-10 text-center">
+
+          <p className="text-sm text-zinc-500 mb-4">
+            Follow the chaos
+          </p>
+
+
+          <div className="flex justify-center gap-3">
+
+            {/* Instagram */}
+            <a
+              href="https://instagram.com/YOUR_USERNAME"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/[0.08] bg-[#18181b] text-zinc-300 hover:text-white hover:border-[#10b981]/40 hover:bg-[#10b981]/5 transition-all"
+            >
+
+              <span className="text-base">
+                ◎
+              </span>
+
+              Instagram
+
+            </a>
+
+
+            {/* Facebook */}
+            <a
+              href="https://facebook.com/YOUR_PROFILE"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/[0.08] bg-[#18181b] text-zinc-300 hover:text-white hover:border-[#10b981]/40 hover:bg-[#10b981]/5 transition-all"
+            >
+
+              <span className="font-bold text-sm">
+                f
+              </span>
+
+              Facebook
+
+            </a>
+
+          </div>
+
+
+          <p className="mt-7 text-xs text-zinc-700">
+            © 2026 Andhbhakt Checker · A completely unnecessary public service
+          </p>
+
+        </div>
+
+      </section>
+
+    </main>
   );
 }
