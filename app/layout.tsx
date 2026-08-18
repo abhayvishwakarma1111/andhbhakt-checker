@@ -74,7 +74,7 @@ export default function RootLayout({
         {/* ✅ ADD THIS (replace with your ID) */}
         <script
           async
-          src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"
+          src="https://www.googletagmanager.com/gtag/js?id=G-GWSWVGSJYY"
         ></script>
 
         <script
@@ -84,7 +84,7 @@ export default function RootLayout({
               function gtag(){dataLayer.push(arguments);}
               window.gtag = gtag;
               gtag('js', new Date());
-              gtag('config', 'G-XXXXXXXXXX');
+              gtag('config', 'G-GWSWVGSJYY');
             `,
           }}
         />
