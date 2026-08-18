@@ -71,6 +71,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        
         {/* ✅ ADD THIS (replace with your ID) */}
         <script
           async
@@ -88,6 +89,7 @@ export default function RootLayout({
             `,
           }}
         />
+        
       </head>
       <body>
         {children}
