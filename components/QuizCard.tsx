@@ -14,14 +14,14 @@ export default function QuizCard({
   selectedToken?: string | null;
 }) {
   return (
-    <div className="rounded-2xl border border-white/[0.08] bg-[#18181b] overflow-hidden">
+    <div className="bg-[#18181b] border border-white/[0.08] rounded-2xl p-5 sm:p-6 shadow-lg shadow-black/30 backdrop-blur-sm ring-1 ring-white/[0.04]">
 
       {/* Accent */}
 
       <div className="h-1 bg-gradient-to-r from-[#10b981] to-[#2dd4bf]" />
 
 
-      <div className="p-6 sm:p-8">
+      <div className="p-2 sm:p-6">
 
         {/* Question label */}
 
@@ -38,14 +38,14 @@ export default function QuizCard({
 
         {/* Question */}
 
-        <h2 className="text-xl sm:text-2xl font-bold leading-snug mb-7">
+        <h2 className="text-lg sm:text-xl font-semibold leading-snug mb-6 sm:mb-8">
           {question.q}
         </h2>
 
 
         {/* Options */}
 
-        <div className="space-y-3">
+        <div className="space-y-2">
 
           {question.options.map((opt, index) => {
 
@@ -60,7 +60,7 @@ export default function QuizCard({
                 key={opt.id}
                 onClick={() => onSelect(opt.id)}
                 disabled={disabled}
-                className={`group w-full flex items-start gap-4 text-left rounded-xl border p-4 transition-all duration-200 ${
+                className={`group w-full flex items-start gap-2 text-left rounded-xl border p-3 transition-all duration-200 ${
                   selected
                     ? "border-[#10b981] bg-[#10b981]/10"
                     : "border-white/[0.08] bg-[#121212] hover:border-[#10b981]/50 hover:bg-[#10b981]/5"

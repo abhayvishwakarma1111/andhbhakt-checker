@@ -1,3 +1,5 @@
+"use client";
+import { useState } from "react";
 import {
   AlertTriangle,
   ArrowRight,
@@ -94,68 +96,67 @@ function severityColor(severity: string) {
 }
 
 export default function AndhbhaktSymptomsPage() {
+  const [menuOpen, setMenuOpen] = useState(false);
   return (
     <main className="min-h-screen bg-[#121212] text-[#f4f4f5]">
 
       {/* ================= NAVBAR ================= */}
 
       <nav className="w-full border-b border-white/[0.08] bg-[#121212]/95 backdrop-blur-md">
-
-        <div className="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-
-          <a
-            href="/"
-            className="flex items-center gap-2.5 group"
-          >
-
-            <Image
-                                            src="/AClogo.png" // Place your file inside the /public folder
-                                            alt="User profile picture"
-                                            width={800} 
-                                              height={500}
-                                              // 3. Use Tailwind to set your desired display height; auto-width preserves proportions
-                                              className="h-15 md:h-25 w-auto object-contain" 
-                                              priority // Tells Next.js to load the logo immediately without lazy-loading
-                                          />
-
-            <span className="font-bold text-xl tracking-tight">
-              Andhbhakt{" "}
-              <span className="text-[#10b981]">
-                Checker
-              </span>
-            </span>
-
-          </a>
-
-
-          <div className="hidden sm:flex items-center gap-7 text-sm text-zinc-400">
-
-            <a
-              href="/"
-              className="hover:text-[#2dd4bf] transition-colors"
-            >
-              Home
-            </a>
-
-            <a
-              href="/how-it-works"
-              className="hover:text-[#2dd4bf] transition-colors"
-            >
-              How It Works
-            </a>
-
-            <a
-              href="/andhbhakt-symptoms"
-              className="text-[#f4f4f5] hover:text-[#2dd4bf] transition-colors"
-            >
-              Andhbhakt Symptoms
-            </a>
-
-          </div>
-
-        </div>
-
-      </nav>
+                    <div className="max-w-6xl mx-auto px-4 sm:px-8 h-14 sm:h-16 flex items-center justify-between">
+                      {/* LEFT: Logo + Title */}
+                      <a href="/" className="flex items-center gap-2.5">
+                        <Image
+                          src="/AClogo.png"
+                          alt="Logo"
+                          width={800}
+                          height={500}
+                          className="h-15 sm:h-11 md:h-12 w-auto object-contain"
+                          priority
+                        />
+            
+                        <span className="font-bold text-xl sm:text-xl tracking-tight">
+                          Andhbhakt <span className="text-[#10b981]">Checker</span>
+                        </span>
+                      </a>
+            
+                      {/* DESKTOP NAV */}
+                      <div className="hidden sm:flex items-center gap-7 text-sm text-zinc-400">
+                        <a href="/" className="text-white hover:text-[#10b981]">
+                          Home
+                        </a>
+                        <a href="/how-it-works" className="hover:text-[#10b981]">
+                          How It Works
+                        </a>
+                        <a href="/andhbhakt-symptoms" className="hover:text-[#10b981]">
+                          Symptoms
+                        </a>
+                      </div>
+            
+                      {/* MOBILE HAMBURGER */}
+                      <button
+                        onClick={() => setMenuOpen(!menuOpen)}
+                        className="sm:hidden text-4xl text-zinc-300"
+                      >
+                        ☰
+                      </button>
+                    </div>
+                    <div className={`${menuOpen ? "block" : "hidden"} sm:hidden`}>
+                      <div className="sm:hidden border-t border-white/[0.08] bg-[#18181b] px-4 py-4 space-y-3 text-sm">
+                        <a href="/" className="block text-white">
+                          Home
+                        </a>
+            
+                        <a href="/how-it-works" className="block text-zinc-300">
+                          How It Works
+                        </a>
+            
+                        <a href="/andhbhakt-symptoms" className="block text-zinc-300">
+                          Symptoms
+                        </a>
+                      </div>
+                    </div>
+                  </nav>
 
 
       {/* ================= HERO ================= */}
@@ -164,7 +165,7 @@ export default function AndhbhaktSymptomsPage() {
 
         <div className="absolute top-[-180px] left-1/2 -translate-x-1/2 w-[500px] h-[500px] bg-[#10b981]/10 blur-[130px] rounded-full pointer-events-none" />
 
-        <div className="relative max-w-4xl mx-auto px-5 sm:px-8 pt-20 sm:pt-28 pb-14 text-center">
+        <div className="relative max-w-4xl mx-auto px-5 sm:px-8 pt-8 sm:pt-20 pb-8 text-center">
 
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/[0.08] bg-[#18181b] text-xs text-zinc-400">
 
@@ -189,7 +190,7 @@ export default function AndhbhaktSymptomsPage() {
           </h1>
 
 
-          <p className="max-w-2xl mx-auto mt-6 text-base sm:text-lg text-zinc-400 leading-relaxed">
+          <p className="max-w-2xl mx-auto mt-5 text-base sm:text-lg text-zinc-400 leading-relaxed">
 
             Think you might have it? Review the symptoms
             below before making any unnecessarily serious
@@ -206,7 +207,7 @@ export default function AndhbhaktSymptomsPage() {
 
       <section className="max-w-3xl mx-auto px-5 sm:px-8 pb-10">
 
-        <div className="rounded-2xl border border-[#eab308]/20 bg-[#eab308]/5 p-5 flex items-start gap-4">
+        <div className="rounded-2xl border border-[#eab308]/20 bg-[#eab308]/5 p-5 flex items-start gap-2">
 
           <AlertTriangle
             className="text-[#eab308] shrink-0"
@@ -236,7 +237,7 @@ export default function AndhbhaktSymptomsPage() {
 
       <section className="max-w-4xl mx-auto px-5 sm:px-8 pb-20">
 
-        <div className="grid sm:grid-cols-2 gap-4">
+        <div className="grid sm:grid-cols-2 gap-2">
 
           {symptoms.map((symptom, index) => (
 
@@ -299,11 +300,11 @@ export default function AndhbhaktSymptomsPage() {
 
       <section className="border-t border-white/[0.08]">
 
-        <div className="max-w-3xl mx-auto px-5 sm:px-8 py-16 text-center">
+        <div className="max-w-3xl mx-auto px-5 sm:px-8 py-8 text-center">
 
           <Search
             size={28}
-            className="mx-auto text-[#10b981] mb-5"
+            className="mx-auto text-[#10b981] mb-3"
           />
 
           <h2 className="text-2xl sm:text-3xl font-black">

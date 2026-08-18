@@ -40,6 +40,7 @@ const roundNames = [
 ];
 
 export default function QuizPage() {
+  const [menuOpen, setMenuOpen] = useState(false);
   const [questions, setQuestions] = useState<Question[]>([]);
   const [idx, setIdx] = useState(0);
 
@@ -179,6 +180,8 @@ export default function QuizPage() {
     );
   }
 
+  
+
   // ============================================
   // Quiz UI
   // ============================================
@@ -189,78 +192,67 @@ export default function QuizPage() {
       {/* ================= NAVBAR ================= */}
 
       <nav className="w-full border-b border-white/[0.08] bg-[#121212]/95 backdrop-blur-md">
-
-        <div className="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
-
-          {/* Logo */}
-
-          <a
-            href="/"
-            className="flex items-center gap-2.5 group"
-          >
-
-            <Image
-                                src="/AClogo.png" // Place your file inside the /public folder
-                                alt="User profile picture"
-                                width={800} 
-                                  height={500}
-                                  // 3. Use Tailwind to set your desired display height; auto-width preserves proportions
-                                  className="h-15 md:h-25 w-auto object-contain" 
-                                  priority // Tells Next.js to load the logo immediately without lazy-loading
-                              />
-
-            <span className="font-bold text-xl tracking-tight">
-              Andhbhakt{" "}
-              <span className="text-[#10b981]">
-                Checker
-              </span>
-            </span>
-
-          </a>
-
-
-          {/* Navigation */}
-
-          <div className="hidden sm:flex items-center gap-7 text-sm text-zinc-400">
-
-            <a
-              href="/"
-              className="hover:text-[#2dd4bf] transition-colors"
-            >
-              Home
-            </a>
-
-            <a
-              href="/how-it-works"
-              className="hover:text-[#2dd4bf] transition-colors"
-            >
-              How It Works
-            </a>
-
-            <a
-              href="/andhbhakt-symptoms"
-              className="hover:text-[#2dd4bf] transition-colors"
-            >
-              Andhbhakt Symptoms
-            </a>
-
-          </div>
-
-          <span className="sm:hidden text-xs text-zinc-600">
-            Test Mode
-          </span>
-
-        </div>
-
-      </nav>
+              <div className="max-w-6xl mx-auto px-4 sm:px-8 h-14 sm:h-16 flex items-center justify-between">
+                {/* LEFT: Logo + Title */}
+                <a href="/" className="flex items-center gap-2.5">
+                  <Image
+                    src="/AClogo.png"
+                    alt="Logo"
+                    width={800}
+                    height={500}
+                    className="h-15 sm:h-11 md:h-12 w-auto object-contain"
+                    priority
+                  />
+      
+                  <span className="font-bold text-xl sm:text-xl tracking-tight">
+                    Andhbhakt <span className="text-[#10b981]">Checker</span>
+                  </span>
+                </a>
+      
+                {/* DESKTOP NAV */}
+                <div className="hidden sm:flex items-center gap-7 text-sm text-zinc-400">
+                  <a href="/" className="text-white hover:text-[#10b981]">
+                    Home
+                  </a>
+                  <a href="/how-it-works" className="hover:text-[#10b981]">
+                    How It Works
+                  </a>
+                  <a href="/andhbhakt-symptoms" className="hover:text-[#10b981]">
+                    Symptoms
+                  </a>
+                </div>
+      
+                {/* MOBILE HAMBURGER */}
+                <button
+                  onClick={() => setMenuOpen(!menuOpen)}
+                  className="sm:hidden text-4xl text-zinc-300"
+                >
+                  ☰
+                </button>
+              </div>
+              <div className={`${menuOpen ? "block" : "hidden"} sm:hidden`}>
+                <div className="sm:hidden border-t border-white/[0.08] bg-[#18181b] px-4 py-4 space-y-3 text-sm">
+                  <a href="/" className="block text-white">
+                    Home
+                  </a>
+      
+                  <a href="/how-it-works" className="block text-zinc-300">
+                    How It Works
+                  </a>
+      
+                  <a href="/andhbhakt-symptoms" className="block text-zinc-300">
+                    Symptoms
+                  </a>
+                </div>
+              </div>
+            </nav>
 
 
       {/* ================= QUIZ AREA ================= */}
 
-      <div className="flex-1 flex items-center justify-center px-5 py-10">
+      <div className="flex-1 flex items-center justify-center px-4 sm:px-5 py-8 sm:py-10">
 
-        <div className="w-full max-w-2xl">
-
+        <div className="w-full max-w-xl sm:max-w-2xl">
           {/* Quiz Heading */}
 
           <div className="text-center mb-8">
@@ -269,11 +261,11 @@ export default function QuizPage() {
               Political Devotion Test
             </p>
 
-            <h1 className="mt-2 text-2xl sm:text-3xl font-bold">
+            <h1 className="mt-2 text-xl sm:text-3xl font-bold leading-tight">
               Let's see what we're dealing with.
             </h1>
 
-            <p className="mt-2 text-sm text-zinc-500">
+            <p className="mt-2 text-xs sm:text-sm text-zinc-500">
               Answer honestly. Or at least convincingly.
             </p>
 
@@ -282,7 +274,7 @@ export default function QuizPage() {
 
           {/* ================= PROGRESS ================= */}
 
-          <div className="mb-6">
+          <div className="mb-4 sm:mb-6">
 
             <div className="flex items-center justify-between mb-3">
 
@@ -311,7 +303,7 @@ export default function QuizPage() {
 
             {/* Segmented progress */}
 
-            <div className="grid grid-cols-8 gap-1.5">
+            <div className="grid grid-cols-8 gap-1">
 
               {Array.from({
                 length: TOTAL_Q,
@@ -335,7 +327,7 @@ export default function QuizPage() {
 
           {/* ================= TIMER ================= */}
 
-          <div className="mb-5">
+          <div className="mb-4 sm:mb-5">
 
             <Timer
               key={idx}
@@ -361,7 +353,7 @@ export default function QuizPage() {
 
           <div className="mt-5 text-center">
 
-            <p className="text-xs text-zinc-600">
+            <p className="text-[11px] sm:text-xs text-zinc-600">
               {hints[idx % hints.length]}
             </p>
 
@@ -370,7 +362,7 @@ export default function QuizPage() {
 
           {/* ================= FOOTER INFO ================= */}
 
-          <div className="mt-8 flex items-center justify-center gap-2 text-xs text-zinc-700">
+          <div className="mt-6 sm:mt-8 flex items-center justify-center gap-2 text-[11px] sm:text-xs text-zinc-700">
 
             <ShieldAlert size={13} />
 
