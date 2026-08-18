@@ -248,7 +248,7 @@ export default function Home() {
 
             {/* Instagram */}
             <a
-              href="https://instagram.com/YOUR_USERNAME"
+              href="https://www.instagram.com/desidemocrazy?utm_source=qr"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/[0.08] bg-[#18181b] text-zinc-300 hover:text-white hover:border-[#10b981]/40 hover:bg-[#10b981]/5 transition-all"
@@ -265,7 +265,7 @@ export default function Home() {
 
             {/* Facebook */}
             <a
-              href="https://facebook.com/YOUR_PROFILE"
+              href="https://www.facebook.com/share/1J939oawxq/?mibextid=wwXIfr"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-white/[0.08] bg-[#18181b] text-zinc-300 hover:text-white hover:border-[#10b981]/40 hover:bg-[#10b981]/5 transition-all"
