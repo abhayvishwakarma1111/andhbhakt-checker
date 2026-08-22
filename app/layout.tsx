@@ -1,12 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { Analytics } from "@vercel/analytics/next"
+import { Analytics } from "@vercel/analytics/next";
 import Script from "next/script";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    "https://andhbhaktchecker.vercel.app"
-  ),
+  metadataBase: new URL("https://andhbhaktchecker.vercel.app"),
 
   title: {
     default: "Andhbhakt Checker — Are You Andhbhakt?",
@@ -72,33 +70,34 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        
-        
-        
-        
-      </head>
-      <body>
-        <Script
-  async
-  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7292621289646718"
-  crossOrigin="anonymous"
-  strategy="afterInteractive"
-/>
-     <Script
-  src="https://www.googletagmanager.com/gtag/js?id=G-GWSWVGSJYY"
-  strategy="afterInteractive"
-/>
+  {/* Google Analytics loader */}
+  <script
+    async
+    src="https://www.googletagmanager.com/gtag/js?id=G-GWSWVGSJYY"
+  ></script>
 
-<Script id="google-analytics" strategy="afterInteractive">
-  {`
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    window.gtag = gtag;
-    gtag('js', new Date());
-    gtag('config', 'G-GWSWVGSJYY');
-  `}
-</Script>
+  {/* AdSense */}
+  <script
+    async
+    src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7292621289646718"
+    crossOrigin="anonymous"
+  ></script>
+</head>
+      <body>
+
+        <script
+  dangerouslySetInnerHTML={{
+    __html: `
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag('js', new Date());
+      gtag('config', 'G-GWSWVGSJYY');
+    `,
+  }}
+/>
         
+
         {children}
         <Analytics />
       </body>
