@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next"
+import Script from "next/script";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
@@ -72,29 +73,31 @@ export default function RootLayout({
     <html lang="en">
       <head>
         
-        {/* ✅ ADD THIS (replace with your ID) */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=G-GWSWVGSJYY"
-        ></script>
-
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              window.gtag = gtag;
-              gtag('js', new Date());
-              gtag('config', 'G-GWSWVGSJYY');
-            `,
-          }}
-        />
+        
         
         
       </head>
       <body>
-        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7292621289646718"
-     crossOrigin="anonymous"></script>
+        <Script
+  async
+  src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7292621289646718"
+  crossOrigin="anonymous"
+  strategy="afterInteractive"
+/>
+     <Script
+  src="https://www.googletagmanager.com/gtag/js?id=G-GWSWVGSJYY"
+  strategy="afterInteractive"
+/>
+
+<Script id="google-analytics" strategy="afterInteractive">
+  {`
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.gtag = gtag;
+    gtag('js', new Date());
+    gtag('config', 'G-GWSWVGSJYY');
+  `}
+</Script>
         
         {children}
         <Analytics />

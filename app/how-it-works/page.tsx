@@ -376,8 +376,17 @@ export default function HowItWorksPage() {
           </div>
 
         </div>
+        <div className="mt-6 py-7 flex justify-center gap-6 text-xs text-zinc-500">
+        <a href="/privacy-policy" className="hover:text-white">
+          Privacy Policy
+        </a>
+        <a href="/contact" className="hover:text-white">
+          Contact
+        </a>
+      </div>
 
       </footer>
+      
 
     </main>
   );
