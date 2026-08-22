@@ -90,8 +90,12 @@ export default function RootLayout({
           }}
         />
         
+        
       </head>
       <body>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7292621289646718"
+     crossOrigin="anonymous"></script>
+        
         {children}
         <Analytics />
       </body>
